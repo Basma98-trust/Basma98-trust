@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi 👋 I'm Basma Hesham
 
-<!--
-**Basma98-trust/Basma98-trust** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer specialized in building modern web applications using React, Angular, and TypeScript.
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML5
+- CSS3
+- Tailwind CSS
+- JavaScript
+- TypeScript
+- React.js
+- Angular
+- Redux
+- React Query
+- Zustand
+- React Hook Form
+- Zod
+- Axios
+
+## 📌 Featured Projects
+
+FASCO E-Commerce  
+https://github.com/Basma98-trust/FASCO-E-Commerce
+
+Yummy Meals  
+https://github.com/Basma98-trust/Yummy-Meals
+
+Smart Login System  
+https://github.com/Basma98-trust/Smart-Login-System
+
+Weather App  
+https://github.com/Basma98-trust/Weather
